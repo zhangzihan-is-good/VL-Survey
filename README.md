@@ -1,5 +1,7 @@
 # VL-Survey
 
+[Browse the literature records online](https://zhangzihan-is-good.github.io/VL-Survey/Literature_records.html). This separate webpage contains all **3,745 article records** numbered in the Supplementary Note. Each title links to its DOI or original source; the arrow reveals authors and the available source abstract. Article identifiers remain the same across screening stages and branches.
+
 The survey's complete English system coding table is available in [Complete_system_coding.xlsx](Complete_system_coding.xlsx). It contains **564 systems and 79 columns** in one worksheet, with one system per row: 238 virtual models and 326 digital twins. Each row includes an article title, publication year, and direct article link.
 
 [Read the column guide online](https://zhangzihan-is-good.github.io/VL-Survey/Coding_table_guide.html) for each column's meaning, possible values, and applicable conditions. The [standalone HTML guide](Coding_table_guide.html) can also be downloaded and opened offline. It supports keyword search and browsing by topic.
